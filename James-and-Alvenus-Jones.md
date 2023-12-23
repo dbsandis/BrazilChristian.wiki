@@ -1,0 +1,1 @@
+More people will know him as "Red" Jones.  The family was from [[North Carolina]].  They made an effort to establish a base between the Belem/Macapa end, going toward Manaus. Having a congregation in [[Santarem]] was important as a good halfway point in the Amazon.
